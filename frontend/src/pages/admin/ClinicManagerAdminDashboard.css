@@ -1,0 +1,205 @@
+/* ============================================
+   CLINIC MANAGER ADMIN - COMPLETE CSS
+   Covers: ClinicManagerDashboard, StaffManagement, Reports
+   ============================================ */
+
+/* ========== CLINIC MANAGER DASHBOARD ========== */
+.clinic-manager-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f8ff 0%, #e6f3ff 100%);
+}
+
+.clinic-manager-dashboard .card {
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.clinic-manager-dashboard .card:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  transform: translateY(-3px);
+}
+
+.clinic-manager-dashboard .card-body {
+  padding: 40px;
+}
+
+/* ========== CLINIC ICON ========== */
+.clinic-icon {
+  font-size: 5rem;
+  color: #6f42c1;
+  margin-bottom: 20px;
+  animation: rotate 4s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ========== HEADER STYLING ========== */
+.clinic-manager-dashboard h1 {
+  color: #6f42c1;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.clinic-manager-dashboard .text-muted {
+  font-size: 1.1rem;
+  color: #6c757d;
+}
+
+/* ========== WELCOME SECTION ========== */
+.welcome-clinic {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 10px;
+}
+
+.info-clinic {
+  font-size: 1.1rem;
+  color: #6c757d;
+}
+
+/* ========== STAFF MANAGEMENT PAGE ========== */
+.staff-management-page {
+  background: #f8f9fa;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.staff-card {
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  border-left: 4px solid #6f42c1;
+}
+
+.staff-card:hover {
+  box-shadow: 0 4px 15px rgba(111, 66, 193, 0.2);
+  transform: translateY(-3px);
+}
+
+/* ========== STAFF TABLE ========== */
+.staff-table-card {
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  background: white;
+  overflow: hidden;
+}
+
+.staff-table thead {
+  background: linear-gradient(135deg, #6f42c1 0%, #5a32a3 100%);
+  color: white;
+}
+
+/* ========== REPORTS PAGE ========== */
+.reports-page {
+  background: #f8f9fa;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.report-card {
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 20px;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  border-top: 4px solid #6f42c1;
+}
+
+/* ========== STATISTICS CARDS ========== */
+.stat-card-clinic {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  border-left: 4px solid #6f42c1;
+}
+
+.stat-card-clinic:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(111, 66, 193, 0.15);
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #6f42c1;
+  margin: 10px 0;
+}
+
+.stat-label {
+  color: #6c757d;
+  font-weight: 600;
+}
+
+/* ========== INFO SECTION ========== */
+.clinic-info {
+  background: linear-gradient(135deg, #6f42c1 0%, #5a32a3 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+.clinic-info small {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ========== BUTTONS ========== */
+.clinic-dashboard .btn-primary {
+  background: linear-gradient(135deg, #6f42c1 0%, #5a32a3 100%);
+  border: none;
+  color: white;
+  border-radius: 8px;
+  padding: 12px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.clinic-dashboard .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(111, 66, 193, 0.4);
+  color: white;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+  .clinic-icon {
+    font-size: 3.5rem;
+  }
+  
+  .clinic-manager-dashboard h1 {
+    font-size: 1.8rem;
+  }
+  
+  .clinic-manager-dashboard .card-body {
+    padding: 30px 20px;
+  }
+  
+  .welcome-clinic {
+    font-size: 1.1rem;
+  }
+  
+  .info-clinic {
+    font-size: 1rem;
+  }
+  
+  .stat-number {
+    font-size: 2rem;
+  }
+}

@@ -1,0 +1,118 @@
+/* ============================================
+   PATIENT APPOINTMENTS PAGE - SEPARATE CSS
+   ============================================ */
+
+/* ========== PAGE CONTAINER ========== */
+.patient-appointments-page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #f8f9fa 0%, #e9ecef 100%);
+  padding: 20px 0;
+}
+
+/* ========== HEADING ========== */
+.patient-appointments-page h3 {
+  color: #667eea;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* ========== CARD STYLING ========== */
+.patient-appointments-page .card {
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ========== APPOINTMENTS TABLE ========== */
+.appointments-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.appointments-table thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.appointments-table thead th {
+  padding: 15px;
+  font-weight: 600;
+  border: none;
+}
+
+.appointments-table tbody tr {
+  transition: all 0.3s ease;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.appointments-table tbody tr:hover {
+  background-color: #f8f9fa;
+  transform: translateX(5px);
+  box-shadow: 0 2px 10px rgba(102, 126, 234, 0.1);
+}
+
+.appointments-table tbody td {
+  padding: 15px;
+  vertical-align: middle;
+}
+
+/* ========== STATUS BADGES ========== */
+.appointments-table .badge {
+  font-size: 0.85rem;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* ========== BUTTON STYLING ========== */
+.back-btn {
+  border-radius: 8px;
+  padding: 10px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+}
+
+.back-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ========== CANCEL BUTTON ========== */
+.appointments-table .btn-sm {
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+}
+
+.appointments-table .btn-sm:hover {
+  transform: scale(1.05);
+}
+
+/* ========== LOADING STATE ========== */
+.patient-appointments-page .text-muted {
+  text-align: center;
+  padding: 40px;
+  font-size: 1.1rem;
+  color: #6c757d;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+  .appointments-table {
+    font-size: 0.9rem;
+  }
+  
+  .appointments-table thead th,
+  .appointments-table tbody td {
+    padding: 10px 5px;
+  }
+  
+  .patient-appointments-page h3 {
+    font-size: 1.5rem;
+  }
+}
+
+

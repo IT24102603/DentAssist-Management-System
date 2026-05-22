@@ -1,0 +1,71 @@
+/* Nurse Patient Details Page Styles */
+
+.treatment-records .card {
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.treatment-records .card:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transform: translateY(-2px);
+}
+
+.treatment-records .card-header {
+  border-bottom: 2px solid #e9ecef;
+}
+
+.treatment-records .card-header h6 {
+  color: #495057;
+  font-weight: 600;
+}
+
+.treatment-records .bg-light {
+  background-color: #f8f9fa !important;
+  border: 1px solid #e9ecef;
+}
+
+.treatment-records .text-primary {
+  color: #0d6efd !important;
+}
+
+.treatment-records .text-success {
+  color: #198754 !important;
+}
+
+.treatment-records .text-info {
+  color: #0dcaf0 !important;
+}
+
+.treatment-records .border-start {
+  border-left-width: 4px !important;
+}
+
+.treatment-records .border-primary {
+  border-left-color: #0d6efd !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .treatment-records .card-header .row {
+    flex-direction: column;
+    text-align: left !important;
+  }
+  
+  .treatment-records .card-header .col-md-4 {
+    margin-top: 10px;
+  }
+}
+
+/* Print styles */
+@media print {
+  .treatment-records .card {
+    break-inside: avoid;
+    box-shadow: none;
+    border: 1px solid #000;
+    margin-bottom: 20px;
+  }
+  
+  .treatment-records .bg-light {
+    background-color: #f0f0f0 !important;
+  }
+}

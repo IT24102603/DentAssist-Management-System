@@ -1,0 +1,174 @@
+/* ============================================
+   DENTIST ADMIN - COMPLETE CSS
+   Covers: DentistDashboard, Scheduled Appointments, Completed Appointments
+   ============================================ */
+
+/* ========== DENTIST DASHBOARD ========== */
+.dentist-dashboard {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.dentist-dashboard .card {
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.dentist-dashboard .card:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.dentist-dashboard .card-body {
+  padding: 40px;
+}
+
+/* ========== DENTIST ICON ========== */
+.dentist-icon {
+  font-size: 5rem;
+  color: #0d6efd;
+  margin-bottom: 20px;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+/* ========== HEADER STYLING ========== */
+.dentist-dashboard h1 {
+  color: #0d6efd;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.dentist-dashboard .text-muted {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+/* ========== BUTTON STYLING ========== */
+.dentist-dashboard .btn {
+  border-radius: 10px;
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.dentist-dashboard .btn-primary {
+  background: linear-gradient(135deg, #0d6efd 0%, #0056b3 100%);
+  box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+  color: white;
+}
+
+.dentist-dashboard .btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(13, 110, 253, 0.4);
+  color: white;
+}
+
+.dentist-dashboard .btn-success {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+  color: white;
+}
+
+.dentist-dashboard .btn-success:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(40, 167, 69, 0.4);
+  color: white;
+}
+
+/* ========== APPOINTMENT LISTS ========== */
+.appointment-list-container {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.appointment-item-dentist {
+  border-left: 4px solid #0d6efd;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.appointment-item-dentist:hover {
+  background-color: #f8f9fa;
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(13, 110, 253, 0.15);
+}
+
+/* ========== PATIENT DETAILS CARD ========== */
+.patient-details-card {
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.patient-details-card:hover {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ========== TREATMENT NOTES ========== */
+.treatment-notes {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 15px;
+  border-left: 4px solid #0d6efd;
+}
+
+/* ========== SCHEDULED APPOINTMENTS PAGE ========== */
+.scheduled-appointments-page {
+  background: #f8f9fa;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+/* ========== COMPLETED APPOINTMENTS PAGE ========== */
+.completed-appointments-page {
+  background: #f8f9fa;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+/* ========== SEARCH AND FILTER ========== */
+.search-filter-bar {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+  .dentist-icon {
+    font-size: 3.5rem;
+  }
+  
+  .dentist-dashboard h1 {
+    font-size: 1.8rem;
+  }
+  
+  .dentist-dashboard .card-body {
+    padding: 30px 20px;
+  }
+  
+  .dentist-dashboard .btn {
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+}

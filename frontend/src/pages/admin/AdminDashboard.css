@@ -1,0 +1,184 @@
+/* ============================================
+   ADMIN DASHBOARD - COMPLETE CSS
+   Covers: AdminDashboard, AdminLogin, AdminSignup
+   ============================================ */
+
+/* ========== ADMIN DASHBOARD STYLES ========== */
+.admin-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px 0;
+}
+
+.admin-dashboard .container {
+  max-width: 1200px;
+}
+
+.admin-dashboard h1 {
+  color: white;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  margin-bottom: 20px;
+}
+
+.admin-dashboard .lead {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.2rem;
+}
+
+.admin-dashboard .card {
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.admin-dashboard .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.admin-dashboard .card-body {
+  padding: 40px;
+}
+
+/* ========== BUTTON STYLES ========== */
+.dental-primary,
+.dental-secondary {
+  border-radius: 50px;
+  padding: 12px 40px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.dental-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.dental-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+  color: white;
+}
+
+.dental-secondary {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+}
+
+.dental-secondary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(245, 87, 108, 0.4);
+  color: white;
+}
+
+/* ========== ICON STYLES ========== */
+.admin-dashboard .bi {
+  font-size: 2rem;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+/* ========== ADMIN LOGIN PAGE ========== */
+.admin-login-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-card {
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  max-width: 450px;
+  width: 100%;
+}
+
+.login-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 30px;
+  border-radius: 20px 20px 0 0;
+  text-align: center;
+}
+
+.login-form {
+  padding: 30px;
+}
+
+/* ========== ADMIN SIGNUP PAGE ========== */
+.admin-signup-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.signup-card {
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  max-width: 500px;
+  width: 100%;
+}
+
+.signup-header {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  padding: 30px;
+  border-radius: 20px 20px 0 0;
+  text-align: center;
+}
+
+.signup-form {
+  padding: 30px;
+}
+
+/* ========== FORM ELEMENTS ========== */
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.form-label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+  .admin-dashboard h1 {
+    font-size: 2rem;
+  }
+  
+  .admin-dashboard .card-body {
+    padding: 30px 20px;
+  }
+  
+  .dental-primary,
+  .dental-secondary {
+    padding: 10px 30px;
+    font-size: 1rem;
+  }
+
+  .login-card,
+  .signup-card {
+    margin: 10px;
+  }
+}

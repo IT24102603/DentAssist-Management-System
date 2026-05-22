@@ -1,0 +1,265 @@
+/* ============================================
+   IT SUPPORT ADMIN - COMPLETE CSS
+   Covers: ITSupportDashboard, DatabaseBackup, ErrorReports, LoginStats
+   ============================================ */
+
+/* ========== IT SUPPORT DASHBOARD ========== */
+.it-support-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+  padding: 20px 0;
+}
+
+.it-support-dashboard h2 {
+  color: #00d4ff;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.it-support-dashboard .text-muted {
+  color: #b0b0b0;
+  font-size: 1.1rem;
+}
+
+/* ========== CARD STYLING ========== */
+.it-support-dashboard .card {
+  border-radius: 15px;
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  background: rgba(26, 26, 46, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.it-support-dashboard .card:hover {
+  border-color: rgba(0, 212, 255, 0.5);
+  box-shadow: 0 8px 30px rgba(0, 212, 255, 0.2);
+  transform: translateY(-3px);
+}
+
+.it-support-dashboard .card-body {
+  padding: 40px;
+  color: white;
+}
+
+/* ========== IT ICON ========== */
+.it-icon {
+  font-size: 5rem;
+  color: #00d4ff;
+  margin-bottom: 20px;
+  text-shadow: 0 0 20px rgba(0, 212, 255, 0.8);
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 20px rgba(0, 212, 255, 0.8);
+  }
+  to {
+    text-shadow: 0 0 30px rgba(0, 212, 255, 1), 0 0 40px rgba(0, 212, 255, 0.8);
+  }
+}
+
+/* ========== BUTTON STYLING ========== */
+.it-support-dashboard .btn {
+  border-radius: 10px;
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.it-support-dashboard .btn-success {
+  background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+  box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+  color: white;
+}
+
+.it-support-dashboard .btn-success:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 212, 255, 0.5);
+  background: linear-gradient(135deg, #00e5ff 0%, #00b8e6 100%);
+  color: white;
+}
+
+.it-support-dashboard .btn-info {
+  background: linear-gradient(135deg, #6c757d 0%, #495057 100%);
+  box-shadow: 0 4px 15px rgba(108, 117, 125, 0.3);
+  color: white;
+}
+
+.it-support-dashboard .btn-info:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(108, 117, 125, 0.5);
+  color: white;
+}
+
+.it-support-dashboard .btn-warning {
+  background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%);
+  box-shadow: 0 4px 15px rgba(255, 193, 7, 0.3);
+  color: white;
+}
+
+.it-support-dashboard .btn-warning:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255, 193, 7, 0.5);
+  color: white;
+}
+
+.it-support-dashboard .btn-secondary {
+  background: linear-gradient(135deg, #6f42c1 0%, #5a32a3 100%);
+  box-shadow: 0 4px 15px rgba(111, 66, 193, 0.3);
+  color: white;
+}
+
+.it-support-dashboard .btn-secondary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(111, 66, 193, 0.5);
+  color: white;
+}
+
+/* ========== HEADER SECTION ========== */
+.dashboard-header-it {
+  background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+  padding: 20px 30px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  color: #1a1a2e;
+}
+
+.dashboard-header-it h2 {
+  color: #1a1a2e;
+  margin: 0;
+}
+
+/* ========== DATABASE BACKUP PAGE ========== */
+.database-backup-page {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.backup-card {
+  background: rgba(26, 26, 46, 0.9);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+/* ========== ERROR REPORTS PAGE ========== */
+.error-reports-page {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.error-list {
+  background: rgba(26, 26, 46, 0.9);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-left: 4px solid #ff4444;
+}
+
+.error-list:hover {
+  background: rgba(40, 40, 60, 0.9);
+  transform: translateX(5px);
+}
+
+/* ========== LOGIN STATS PAGE ========== */
+.login-stats-page {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-box {
+  background: rgba(26, 26, 46, 0.9);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.stat-box:hover {
+  border-color: rgba(0, 212, 255, 0.6);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 212, 255, 0.2);
+}
+
+.stat-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #00d4ff;
+  margin: 10px 0;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.stat-description {
+  color: #b0b0b0;
+  font-size: 0.9rem;
+}
+
+/* ========== PASSWORD MANAGEMENT ========== */
+.password-management-page {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.password-form {
+  background: rgba(26, 26, 46, 0.9);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  border-radius: 12px;
+  padding: 25px;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+  .it-icon {
+    font-size: 3.5rem;
+  }
+  
+  .it-support-dashboard h2 {
+    font-size: 1.8rem;
+  }
+  
+  .it-support-dashboard .card-body {
+    padding: 30px 20px;
+  }
+  
+  .dashboard-header-it {
+    padding: 15px 20px;
+  }
+  
+  .it-support-dashboard .btn {
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-value {
+    font-size: 2rem;
+  }
+}

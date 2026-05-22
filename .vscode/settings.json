@@ -1,0 +1,54 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.import.gradle.enabled": false,
+    "java.import.maven.enabled": true,
+    "java.maven.downloadSources": true,
+    "java.maven.downloadJavadoc": true,
+    "maven.executable.path": "mvn",
+    "spring-boot.ls.java.home": null,
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.format.settings.url": "https://raw.githubusercontent.com/google/styleguide/gh-pages/eclipse-java-google-style.xml",
+    "java.format.settings.profile": "GoogleStyle",
+    "files.exclude": {
+        "**/node_modules": true,
+        "**/target": true,
+        "**/.git": true,
+        "**/.DS_Store": true
+    },
+    "search.exclude": {
+        "**/node_modules": true,
+        "**/target": true,
+        "**/dist": true,
+        "**/build": true
+    },
+    "files.watcherExclude": {
+        "**/node_modules/**": true,
+        "**/target/**": true
+    },
+    "terminal.integrated.cwd": "${workspaceFolder}",
+    "npm.packageManager": "npm",
+    "typescript.preferences.importModuleSpecifier": "relative",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": "explicit"
+    },
+    "emmet.includeLanguages": {
+        "javascript": "javascriptreact"
+    },
+    "workbench.colorCustomizations": {
+        "activityBar.background": "#2563eb",
+        "activityBar.foreground": "#ffffff",
+        "activityBarBadge.background": "#ffffff",
+        "activityBarBadge.foreground": "#2563eb"
+    },
+    "workbench.colorTheme": "Default Dark+",
+    "explorer.fileNesting.enabled": true,
+    "explorer.fileNesting.patterns": {
+        "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+        "*.jsx": "${capture}.js",
+        "*.ts": "${capture}.js, ${capture}.js.map, ${capture}.d.ts",
+        "*.tsx": "${capture}.ts, ${capture}.js",
+        "package.json": "package-lock.json, npm-shrinkwrap.json, yarn.lock",
+        "pom.xml": "target/"
+    }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "dentassist-management-system",
+  "version": "1.0.0",
+  "description": "Dental Management System Frontend",
+  "main": "index.js",
+  "scripts": {
+    "dev": "cd frontend && npm start",
+    "start": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "test": "cd frontend && npm test",
+    "install:frontend": "cd frontend && npm install"
+  },
+  "keywords": ["dental", "management", "system", "healthcare", "appointments", "frontend", "react"],
+  "author": "DentAssist Team",
+  "license": "MIT"
+}

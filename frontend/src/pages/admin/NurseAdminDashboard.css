@@ -1,0 +1,186 @@
+/* ============================================
+   NURSE ADMIN - COMPLETE CSS
+   Covers: NurseDashboard, PatientDetails, VitalsEntry
+   ============================================ */
+
+/* ========== NURSE DASHBOARD ========== */
+.nurse-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #e3f2fd 0%, #f8f9fa 100%);
+}
+
+.nurse-dashboard .card {
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.nurse-dashboard .card:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  transform: translateY(-3px);
+}
+
+.nurse-dashboard .card-body {
+  padding: 40px;
+}
+
+/* ========== NURSE ICON ========== */
+.nurse-icon {
+  font-size: 5rem;
+  color: #17a2b8;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ========== HEADER STYLING ========== */
+.nurse-dashboard h1 {
+  color: #17a2b8;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.nurse-dashboard .text-muted {
+  font-size: 1.1rem;
+  color: #6c757d;
+}
+
+/* ========== WELCOME MESSAGE ========== */
+.welcome-nurse {
+  font-size: 1.2rem;
+  color: #495057;
+  margin-top: 20px;
+}
+
+/* ========== PATIENT DETAILS PAGE ========== */
+.patient-details-page {
+  background: #f8f9fa;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.patient-info-card {
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  margin-bottom: 20px;
+  background: white;
+}
+
+/* ========== VITALS ENTRY FORM ========== */
+.vitals-form {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.vitals-input-group {
+  margin-bottom: 20px;
+}
+
+.vitals-label {
+  font-weight: 600;
+  color: #17a2b8;
+  margin-bottom: 8px;
+}
+
+/* ========== FILE UPLOAD SECTION ========== */
+.file-upload-section {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+  border: 2px dashed #17a2b8;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.file-upload-section:hover {
+  border-color: #138496;
+  background: #e3f2fd;
+}
+
+/* ========== TAB NAVIGATION ========== */
+.patient-tabs {
+  border-bottom: 2px solid #17a2b8;
+}
+
+.patient-tabs .nav-link {
+  color: #17a2b8;
+  font-weight: 600;
+  border-radius: 0;
+}
+
+.patient-tabs .nav-link.active {
+  background: #17a2b8;
+  color: white;
+}
+
+/* ========== APPOINTMENT LIST ========== */
+.nurse-appointment-list {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.appointment-item-nurse {
+  border-left: 4px solid #17a2b8;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.appointment-item-nurse:hover {
+  background-color: #e3f2fd;
+  transform: translateX(5px);
+}
+
+/* ========== BUTTON STYLING ========== */
+.nurse-dashboard .btn-info {
+  background: linear-gradient(135deg, #17a2b8 0%, #138496 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.nurse-dashboard .btn-info:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(23, 162, 184, 0.4);
+  color: white;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+  .nurse-icon {
+    font-size: 3.5rem;
+  }
+  
+  .nurse-dashboard h1 {
+    font-size: 1.8rem;
+  }
+  
+  .nurse-dashboard .card-body {
+    padding: 30px 20px;
+  }
+  
+  .welcome-nurse {
+    font-size: 1rem;
+  }
+
+  .vitals-form {
+    padding: 15px;
+  }
+}

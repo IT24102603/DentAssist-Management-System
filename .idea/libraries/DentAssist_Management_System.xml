@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="DentAssist-Management-System">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="file://$PROJECT_DIR$/backend/src/main/java" />
+      <root url="file://$PROJECT_DIR$/backend/src/main/java/com/dentassist/dto/request" />
+      <root url="file://$PROJECT_DIR$/backend/src/main/java/com/dentassist/dto/response" />
+    </SOURCES>
+  </library>
+</component>

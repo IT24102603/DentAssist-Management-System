@@ -1,0 +1,200 @@
+/* ============================================
+   RECEPTIONIST ADMIN - COMPLETE CSS
+   Covers: ReceptionistDashboard, AppointmentManagement, PatientManagement
+   ============================================ */
+
+/* ========== RECEPTIONIST DASHBOARD ========== */
+.receptionist-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff5f5 0%, #f8f9fa 100%);
+}
+
+.receptionist-dashboard h2 {
+  color: #e83e8c;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.receptionist-dashboard .text-muted {
+  font-size: 1.1rem;
+  color: #6c757d;
+}
+
+/* ========== CARD STYLING ========== */
+.receptionist-dashboard .card {
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 5px 20px rgba(232, 62, 140, 0.15);
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.receptionist-dashboard .card:hover {
+  box-shadow: 0 8px 30px rgba(232, 62, 140, 0.25);
+  transform: translateY(-3px);
+}
+
+.receptionist-dashboard .card-body {
+  padding: 40px;
+}
+
+/* ========== RECEPTIONIST ICON ========== */
+.receptionist-icon {
+  font-size: 5rem;
+  color: #e83e8c;
+  margin-bottom: 20px;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* ========== HEADER SECTION ========== */
+.dashboard-header {
+  background: linear-gradient(135deg, #e83e8c 0%, #d63384 100%);
+  padding: 20px 30px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.dashboard-header h2 {
+  color: white;
+  margin: 0;
+}
+
+/* ========== WELCOME MESSAGE ========== */
+.welcome-receptionist {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 10px;
+}
+
+.info-receptionist {
+  font-size: 1.1rem;
+  color: #6c757d;
+}
+
+/* ========== APPOINTMENT MANAGEMENT PAGE ========== */
+.appointment-management-page {
+  background: #f8f9fa;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.appointment-table-card {
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  background: white;
+}
+
+/* ========== APPOINTMENT FILTERS ========== */
+.appointment-filters {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* ========== APPOINTMENT CARD ========== */
+.appointment-card-receptionist {
+  border-left: 4px solid #e83e8c;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 15px;
+  background: white;
+  transition: all 0.3s ease;
+}
+
+.appointment-card-receptionist:hover {
+  box-shadow: 0 4px 15px rgba(232, 62, 140, 0.2);
+  transform: translateX(5px);
+}
+
+/* ========== PATIENT MANAGEMENT ========== */
+.patient-management-page {
+  background: #f8f9fa;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.patient-card-receptionist {
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.patient-card-receptionist:hover {
+  box-shadow: 0 4px 15px rgba(232, 62, 140, 0.15);
+  transform: translateY(-3px);
+}
+
+/* ========== BUTTONS ========== */
+.receptionist-dashboard .btn {
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.receptionist-dashboard .btn-danger {
+  background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+  border: none;
+  color: white;
+}
+
+.receptionist-dashboard .btn-success {
+  background: linear-gradient(135deg, #28a745 0%, #218838 100%);
+  border: none;
+  color: white;
+}
+
+.receptionist-dashboard .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ========== MODAL STYLING ========== */
+.modal-receptionist .modal-header {
+  background: linear-gradient(135deg, #e83e8c 0%, #d63384 100%);
+  color: white;
+  border-radius: 10px 10px 0 0;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+  .receptionist-icon {
+    font-size: 3.5rem;
+  }
+  
+  .receptionist-dashboard h2 {
+    font-size: 1.8rem;
+  }
+  
+  .receptionist-dashboard .card-body {
+    padding: 30px 20px;
+  }
+  
+  .dashboard-header {
+    padding: 15px 20px;
+  }
+  
+  .welcome-receptionist {
+    font-size: 1.1rem;
+  }
+  
+  .info-receptionist {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,64 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "🦷 DentAssist - Full Stack (Backend + Frontend)",
+            "request": "launch",
+            "mainClass": "com.dentassist.DentAssistApplication",
+            "projectName": "dentassist-backend",
+            "cwd": "${workspaceFolder}/backend",
+            "args": [],
+            "vmArgs": "-Dspring.profiles.active=dev",
+            "env": {},
+            "preLaunchTask": "Start Frontend Server",
+            "postDebugTask": "Stop Frontend Server",
+            "console": "internalConsole",
+            "internalConsoleOptions": "openOnSessionStart"
+        },
+        {
+            "type": "java", 
+            "name": "🔧 DentAssist - Backend Only",
+            "request": "launch",
+            "mainClass": "com.dentassist.DentAssistApplication",
+            "projectName": "dentassist-backend",
+            "cwd": "${workspaceFolder}/backend",
+            "args": [],
+            "vmArgs": "-Dspring.profiles.active=dev",
+            "env": {},
+            "console": "internalConsole",
+            "internalConsoleOptions": "openOnSessionStart"
+        },
+        {
+            "type": "node",
+            "name": "⚛️ DentAssist - Frontend Only", 
+            "request": "launch",
+            "cwd": "${workspaceFolder}/frontend",
+            "runtimeExecutable": "npm",
+            "runtimeArgs": ["start"],
+            "console": "integratedTerminal",
+            "internalConsoleOptions": "openOnSessionStart",
+            "port": 3000,
+            "serverReadyAction": {
+                "pattern": "Local:\\s+(https?://[^\\s]+)",
+                "uriFormat": "%s",
+                "action": "openExternally"
+            }
+        }
+    ],
+    "compounds": [
+        {
+            "name": "🚀 DentAssist - Full Stack Development",
+            "configurations": [
+                "🔧 DentAssist - Backend Only",
+                "⚛️ DentAssist - Frontend Only"
+            ],
+            "stopAll": true,
+            "presentation": {
+                "hidden": false,
+                "group": "DentAssist",
+                "order": 1
+            }
+        }
+    ]
+}
